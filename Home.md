@@ -1,6 +1,7 @@
 Welcome to the Basic-Router-Config wiki!
 
 **Authentication, Authorization, Accounting**
+
 By default, a Cisco IOS devices performs authentication using the line password and authorization based on a level 15 enabled password. It a security issue for most companies who desire more control over their network. Access control allows an administrator to manage access and control over their network.
 
 > router(config)# aaa new-model
