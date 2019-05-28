@@ -4,7 +4,7 @@ An AS is a collection of connected Internet Protocol (**IP**) which is controlle
 
 When a neighbor is defined, it is automatically added to the **address-family ipv4** section which will populate on the running-configuration. Hence, the administrator does not need to manually add network addresses to be advertised.
 
-> router(config)# **router bgp** _as-number_
+> router(config)# **router bgp** {_as-number_}
 
 * _as-number_ is a unique number that is used to identify BGP processing.
 
@@ -12,7 +12,7 @@ When a neighbor is defined, it is automatically added to the **address-family ip
 
 * It enables the generation of logging messages that is used to identify BGP processing.
 
-> router(config)# **bgp router-id** _ip-address_
+> router(config)# **bgp router-id** {_ip-address_}
 
 * It is used to identify the routing device from which a packet originated. It is an identification of the router device rather than the interface.
 
@@ -34,12 +34,12 @@ When a neighbor is defined, it is automatically added to the **address-family ip
 * Forces the router to use the IP address of the specified interface to talk to a neighbor.
 * _interface_ - the name of the interface used to talk to the remote BGP neighbor.
 
-> router(config-router)# **network** _network-address_ **mask** _subnet-mask_
+> router(config-router)# **network** {_network-address_} **mask** {_subnet-mask_}
 
 * Adds a local network to the AS and enters it to the BGP table
 
-> router(config-router)# **timers bgp** _keepalive holdtime_
+> router(config-router)# **timers bgp** {_keepalive_} {_holdtime_}
 
 * Adjusts the BGP timers which tells whether the neighboring network is down or not.
 * _keepalive_ - waits for a keepalive message from a neighbor before whether the connection is down or not.
-* _holdtime_ - waits for keepalive, update, or notification message from a neighboring network before deciding the connection is donw or not.
+* _holdtime_ - waits for keepalive, update, or notification message from a neighboring network before deciding the connection is down or not.
