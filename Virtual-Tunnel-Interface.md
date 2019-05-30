@@ -44,4 +44,4 @@ A tunneling protocol used to encapsulate different types of network layer protoc
 
 > router(config-if)# **tunnel vrf** _vrf-name_
 
-Associates the VRF instance with a specific tunnel destination
+* Associates the VRF instance with a specific tunnel destination
