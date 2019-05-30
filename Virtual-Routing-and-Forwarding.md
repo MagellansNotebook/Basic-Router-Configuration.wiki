@@ -2,9 +2,11 @@ VRF allows multiple instances to co-exist in a router and work simultaneously. T
 
 > router(config)# **ip vrf** _vrf-name_
 
-Names the VRF, and enter VRF configruation mode.
+* names the VRF, and enter VRF configruation mode.
+* _vrf-name_ - name for the VRF instance.
 
 > router(config-if)# **ip vrf** forwarding _vrf-name_
 
-Associates the VRF with the Layer 3 interface such as physical interfaces, sub-interfaces and tunnels.
+* associates the VRF with the Layer 3 interface such as physical interfaces, sub-interfaces and tunnels.
+* _vrf-name_ - name for the VRF instance.
 
