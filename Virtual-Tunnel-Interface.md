@@ -41,3 +41,7 @@ A tunneling protocol used to encapsulate different types of network layer protoc
 > router(config-if)# **service-policy output** _policy-map-name_
 
 * Attaches a policy map to the tunnel.
+
+> router(config-if)# **tunnel vrf** _vrf-name_
+
+Associates the VRF instance with a specific tunnel destination
