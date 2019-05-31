@@ -9,7 +9,7 @@ VRF allows multiple instances to co-exist in a router and work simultaneously. T
 
 * creates a routing and forwarding table for a vrf instance.
 * _route-distinguisher_ - it is the IP address used by the VRF instance and it is usually set similar to a loopback address.
-*_arbritrary_ - it distinguishes the VRF instance from other routing tables. Hence, the same IP address can be used but advertised differently into the network.
+* _arbritrary_ - it distinguishes the VRF instance from other routing tables. Hence, the same IP address can be used but advertised differently into the network.
 
 > router(config-if)# **ip vrf** forwarding _vrf-name_
 
