@@ -5,7 +5,7 @@ VRF allows multiple instances to co-exist in a router and work simultaneously. T
 * Names the VRF, and enter VRF configruation mode.
 * _vrf-name_ - name for the VRF instance.
 
-> router(config)# **rd** _route-distinguisher_ : _arbitrary-number_
+> router(config-vrf)# **rd** _route-distinguisher_ : _arbitrary-number_
 
 * creates a routing and forwarding table for a VRF instance.
 * _route-distinguisher_ - it is the IP address used by the VRF instance and it is usually set similar to a loopback address.
