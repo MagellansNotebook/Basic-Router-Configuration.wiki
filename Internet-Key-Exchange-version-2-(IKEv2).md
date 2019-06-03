@@ -115,7 +115,7 @@ IKEv2 is a VPN encryption protocol that secures network traffic. It establishes 
 
 > router(ipsec-profile)# **set pfs** _group-num_
 * Perfect Forward Secrecy (PFS) ensure the same key is not generated again in order to force a new key authentication.
-* __group number_ - must be specified and similar to all peers that is part of a network. Otherwise, the authentication will not occur. If no PFS set between devices a default group1 is set.
+* _group number_ - must be specified and similar to all peers that is part of a network. Otherwise, the authentication will not occur. If no PFS set between devices a default group1 is set.
 
 
 
