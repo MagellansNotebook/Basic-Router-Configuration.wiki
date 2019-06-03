@@ -29,7 +29,7 @@ When a neighbor is defined, it is automatically added to the **address-family ip
 * _peer-group name_ - name of a BGP peer group.
 * _as-number_ - AS number of the neighbor or peer-group.
 
-> router(config-router)# **neighbor** {_ip-address_ | _peer-group name_} **update-source** {_interface_}
+> router(config-router)# **neighbor** { _ip-address_ | _peer-group name_ } **update-source** {_interface_}
 
 * Forces the router to use the IP address of the specified interface to talk to a neighbor.
 * _interface_ - the name of the interface used to talk to the remote BGP neighbor.
