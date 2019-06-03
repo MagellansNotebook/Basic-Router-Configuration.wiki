@@ -2,7 +2,7 @@ Static routes defines explicit paths between two routers and it cannot be automa
 
 It is best practice to use static routes where a network traffic is predictable and the network architecture is simple.
 
-> router(config)# **ip route** {_destination-network_}{_subnet-mask_} {_next-hop-address_ | _NULL0_}
+> router(config)# **ip route** {_destination-network_}{_subnet-mask_} { _next-hop-address_ | _NULL0_ }
 
 * _destination_network_ - the address of the remote network
 * _subnet_mask_ - subnet mask of the remote network
