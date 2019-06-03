@@ -12,7 +12,7 @@ IKEv2 is a VPN encryption protocol that secures network traffic. It establishes 
 * specifies the transforms integrity algorithm type.
 * _md5_ is no longer recommended.
 
-> router(config-ikev2-proposal)# group { _1_ | _2_ | _5_ | _14_ | _15_ | _16_ | _19_ | _20_ | _24_ }
+> router(config-ikev2-proposal)# **group** { _1_ | _2_ | _5_ | _14_ | _15_ | _16_ | _19_ | _20_ | _24_ }
 * Specifies the Diffie-Hellman (DH) group identifier. As a general guidelines it is recommended to use a 2048-bit group.
 * _1_ - 768-bit DH is no longer recommended.
 * _2_ - 1024-bit DH is no longer recommended.
