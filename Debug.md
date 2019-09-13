@@ -4,4 +4,7 @@ Debug is provides diagnostic information of networking events, protocol status a
 * The command shows the source and destination of the IPSec tunnel endpoints.
 
 > router# **debug ip nat translations**
-* Debugs network translations
+* Debugs network translations.
+
+> router# **u all**
+* Disables all debugging.
