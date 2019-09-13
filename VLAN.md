@@ -2,6 +2,8 @@ IEEE 802.1Q or better known as dot1q is an industry standard that implements mul
 
 > router(config-if)# **encapsulation dot1q** _VLAN-num_
 
-Adding name to a VLAN.
+Creating VLAN into a switch. The commands below are required when routing VLAN into a switch.
 
-> router(config-vlan)# **name**  _VLAN-name_
+> switch(config)# vlan _number_
+
+> switch(config-vlan)# **name**  _VLAN-name_
