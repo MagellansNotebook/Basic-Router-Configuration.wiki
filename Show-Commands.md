@@ -12,6 +12,9 @@ Show command are useful for examining status of a network and router configurati
 > router# **show ip int brief**
 * A command used to view a summary of the router interface.
 
+> router# **show int des**
+* Displays the description of each port.
+
 > router# **show run**
 * Displays the current router configuration.
 
