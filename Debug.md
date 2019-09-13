@@ -2,3 +2,6 @@ Debug is provides diagnostic information of networking events, protocol status a
 
 > router# **debug crypto ipsec**
 * The command shows the source and destination of the IPSec tunnel endpoints.
+
+> router# **debug ip nat translations**
+* Debugs network translations
