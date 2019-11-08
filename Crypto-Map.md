@@ -1,5 +1,7 @@
 **Crypto Maps** are set to an interface. It selects a data flows that needed security processing and defines the policy for these traffic. It also, sets the peer connection to which that traffic needs to go to.
 
+For further information refer to Wiki-[IKEv2](https://github.com/MagellansNotebook/Basic-Router-Configuration/wiki/Internet-Key-Exchange-version-2-(IKEv2)).
+
 > router(config)# **crypto map** _Crypto-Name_ **10 ipsec-isakmp**
 
 * Creates and enters the configuration mode for crypto map.
