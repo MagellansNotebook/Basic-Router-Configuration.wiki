@@ -9,11 +9,11 @@ Show command are useful for examining status of a network and router configurati
 > router# **show crypto ipsec sa**
 * Displays the inbound packets with the transform-set being used to establish a security association with the outbound packets. The show command will also display if the security association is active or not.
 
-> router# **show ip int brief**
-* A command used to view a summary of the router interface.
-
 > router# **show int des**
 * Displays the description of each port.
+
+> router# **show ip int brief**
+* A command used to view a summary of the router interface.
 
 > router# **show run**
 * Displays the current router configuration.
