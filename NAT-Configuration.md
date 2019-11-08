@@ -14,6 +14,6 @@ NAT enables private IP address to connect to a Public IP address. NAT simply con
 - _Local-ip_ is the private IP address
 - _Global-ip_ is the public IP address
 
-> router(config)# **ip nat inside source list** _access-list_ interface _interface-port-number_ overload
+> router(config)# **ip nat inside source list** _access-list_ **interface** _interface-port-number_ **overload**
 
 * Translates the IP addresses listed in the access-list into the public IP address via the interface connected to the public domain or device.
