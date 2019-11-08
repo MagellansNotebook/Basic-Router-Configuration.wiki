@@ -1,10 +1,10 @@
-DMVPN is an improved architecture of hub and spoke relationship. A generic hub and spoke design involves a point-to-point connections on every tunnel between devices. It means a tunnel can only have one destination. However, DMVPN presents multiple destination without configuring individual tunnels to the new spoke connection.
+**DMVPN** is an improved architecture of hub and spoke relationship. A generic hub and spoke design involves a point-to-point connections on every tunnel between devices. It means a tunnel can only have one destination. However, **DMVPN** presents multiple destination without configuring individual tunnels to the new spoke connection.
 
-Configuring a DMVPN is similar to any VPN script. The DMVPN tunnel still requires an IP address and a tunnel source. But, the tunnel destination is configured to multipoint.
+Configuring a **DMVPN** is similar to any **VPN** script. The **DMVPN** tunnel still requires an IP address and a tunnel source. But, the tunnel destination is configured to multipoint.
 
 > router(config-if)# **tunnel mode** _gre_ _multipoint_
 
-* By default the tunnel mode is point-to-point GRE. _multipoint_ enables to be used in multipoint NBMA (Non-Broadcast Multiple Access Network) mode.
+* By default the tunnel mode is point-to-point **GRE**. _multipoint_ enables to be used in multipoint **NBMA** (Non-Broadcast Multiple Access Network) mode.
 
 > router(config-if)# **no ip redirects**
 
@@ -28,7 +28,7 @@ Configuring a DMVPN is similar to any VPN script. The DMVPN tunnel still require
 
 > router(config-if)# **ip nhrp network-id** _network-id_
 
-* It is used to differentiate between networks when multiple DMVPN are used.
+* It is used to differentiate between networks when multiple **DMVPN** are used.
 
 > router(config-if)# **ip nhrp nhs** _hub-ip-address_
 
