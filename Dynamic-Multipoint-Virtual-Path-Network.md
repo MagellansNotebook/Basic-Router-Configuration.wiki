@@ -14,3 +14,18 @@ Configuring a DMVPN is similar to any VPN script. The tunnel still requires an I
 
 * Forwards the multicast packets to the multicast destination list. The multicast destination list is the IP address of spokes that were added dynamically. 
 
+> router(config-if)# **ip nhrp map** _hub-tunnel-address_ _hub-physical-address_
+
+* Creates a static route to the Hub. This command line is configured in spoke.
+
+> router(config-if)# **ip nhrp map multicast** _hub-physical-address_ 
+
+* Specifies the destination of the multicast packet which is the physical port of the hub.
+
+> router(config-if)# **ip nhrp network-id** _network-id_
+
+* It is used to differentiate between networks when multiple DMVPN are used.
+
+> router(config-if)# **ip nhrp nhs** _hub-ip-address_
+
+* Specifies the NHRP server which is the tunnel IP address of the hub.
