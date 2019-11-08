@@ -2,7 +2,7 @@
 
 Configuring a **DMVPN** is similar to any **VPN** script. The **DMVPN** tunnel still requires an IP address and a tunnel source. But, the tunnel destination is configured to multipoint.
 
-Refer to the Wiki-[VPN](https://github.com/MagellansNotebook/Basic-Router-Configuration/wiki/Virtual-Tunnel-Interface) for more configuration settings for tunnels. 
+Refer to the Wiki-[VTI](https://github.com/MagellansNotebook/Basic-Router-Configuration/wiki/Virtual-Tunnel-Interface) for more configuration settings for tunnels. 
 
 > router(config-if)# **tunnel mode** _gre_ _multipoint_
 
