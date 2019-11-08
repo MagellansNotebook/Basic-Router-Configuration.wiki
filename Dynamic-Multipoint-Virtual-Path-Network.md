@@ -1,0 +1,1 @@
+DMVPN is an improved architecture of hub and spoke relationship. A generic hub and spoke design involves a point-to-point connections on every tunnel between devices. It means a tunnel can only have one destination. However, DMVPN presents multiple destination without configuring individual tunnels to the new spoke connection.
