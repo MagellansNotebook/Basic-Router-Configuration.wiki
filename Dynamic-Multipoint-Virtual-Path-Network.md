@@ -4,7 +4,11 @@ Configuring a DMVPN is similar to any VPN script. The DMVPN tunnel still require
 
 > router(config-if)# **tunnel mode** _gre_ _multipoint_
 
-* **tunnel mode** - by default the tunnel mode is point-to-point GRE. _multipoint_ enables to be used in multipoint NBMA (Non-Broadcast Multiple Access Network) mode.
+* By default the tunnel mode is point-to-point GRE. _multipoint_ enables to be used in multipoint NBMA (Non-Broadcast Multiple Access Network) mode.
+
+> router(config-if)# **no ip redirects**
+
+* Stops packets from being send to the same interface it was received.
 
 > router(config-if)# **ip nhrp authentication** _authentication-word_
 
